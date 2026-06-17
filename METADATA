@@ -5,9 +5,10 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/cabo/cn-cbor"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/cabo/cn-cbor.git"
+    version: "c2e53733a895587c2910d2b2a1312d4224e5a474"
   }
   version: "c2e53733a895587c2910d2b2a1312d4224e5a474"
   license_type: NOTICE
